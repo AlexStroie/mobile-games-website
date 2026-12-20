@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #1e293b, #172554);
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+    color: #ffffff;
+}
+
+header p {
+    color: #94a3b8;
+    margin: 8px 0;
+}
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+h2 {
+    color: #f8fafc;
+}
+
+h3 {
+    color: #ffffff;
+}
+
+.intro {
+    text-align: center;
+    padding: 30px 0 50px;
+}
+
+.intro h2 {
+    font-size: 36px;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 25px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+}
+
+a {
+    color: #60a5fa;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.contact {
+    margin-top: 60px;
+}
+
+.policy {
+    max-width: 850px;
+}
+
+.policy section {
+    margin-bottom: 30px;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #94a3b8;
+    border-top: 1px solid #334155;
+}
